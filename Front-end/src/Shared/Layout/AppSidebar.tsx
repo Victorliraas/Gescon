@@ -54,7 +54,7 @@ export function SidebarBody({ collapsed, onToggle, onNavigate }: Props) {
             );
             return collapsed ? (
               <Tooltip key={item.url}>
-                <TooltipTrigger asChild>{link}</TooltipTrigger>
+                <TooltipTrigger>{link}</TooltipTrigger>
                 <TooltipContent side="right">{item.title}</TooltipContent>
               </Tooltip>
             ) : (
